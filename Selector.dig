@@ -25,17 +25,32 @@
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
-      <elementAttributes/>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Input 0</string>
+        </entry>
+      </elementAttributes>
       <pos x="360" y="80"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
-      <elementAttributes/>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Input 1</string>
+        </entry>
+      </elementAttributes>
       <pos x="360" y="240"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
-      <elementAttributes/>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Selector</string>
+        </entry>
+      </elementAttributes>
       <pos x="360" y="160"/>
     </visualElement>
     <visualElement>
@@ -55,7 +70,12 @@
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
-      <elementAttributes/>
+      <elementAttributes>
+        <entry>
+          <string>Label</string>
+          <string>Output</string>
+        </entry>
+      </elementAttributes>
       <pos x="680" y="160"/>
     </visualElement>
   </visualElements>

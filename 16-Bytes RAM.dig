@@ -3716,118 +3716,6 @@
       <pos x="1820" y="-8280"/>
     </visualElement>
     <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>Label</string>
-          <string>RAM Bit 0</string>
-        </entry>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-      </elementAttributes>
-      <pos x="1880" y="-8920"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>Label</string>
-          <string>RAM Bit 1</string>
-        </entry>
-      </elementAttributes>
-      <pos x="1880" y="-8880"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>Label</string>
-          <string>RAM Bit 2</string>
-        </entry>
-      </elementAttributes>
-      <pos x="1880" y="-8840"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>Label</string>
-          <string>RAM Bit 3</string>
-        </entry>
-      </elementAttributes>
-      <pos x="1880" y="-8800"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>Label</string>
-          <string>RAM Bit 4</string>
-        </entry>
-      </elementAttributes>
-      <pos x="1880" y="-8760"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>Label</string>
-          <string>RAM Bit 5</string>
-        </entry>
-      </elementAttributes>
-      <pos x="1880" y="-8720"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>Label</string>
-          <string>RAM Bit 6</string>
-        </entry>
-      </elementAttributes>
-      <pos x="1880" y="-8680"/>
-    </visualElement>
-    <visualElement>
-      <elementName>In</elementName>
-      <elementAttributes>
-        <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
-        </entry>
-        <entry>
-          <string>Label</string>
-          <string>RAM Bit 7</string>
-        </entry>
-      </elementAttributes>
-      <pos x="1880" y="-8640"/>
-    </visualElement>
-    <visualElement>
       <elementName>D_FF</elementName>
       <elementAttributes>
         <entry>
@@ -4037,57 +3925,113 @@
       <elementName>In</elementName>
       <elementAttributes>
         <entry>
-          <string>rotation</string>
-          <rotation rotation="2"/>
+          <string>Label</string>
+          <string>Bit 0</string>
         </entry>
         <entry>
-          <string>Label</string>
-          <string>Address Bit 0</string>
+          <string>rotation</string>
+          <rotation rotation="3"/>
         </entry>
       </elementAttributes>
-      <pos x="1880" y="-9120"/>
+      <pos x="2240" y="-9220"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
       <elementAttributes>
         <entry>
           <string>rotation</string>
-          <rotation rotation="2"/>
+          <rotation rotation="3"/>
         </entry>
         <entry>
           <string>Label</string>
-          <string>Address Bit 1</string>
+          <string>Bit 1</string>
         </entry>
       </elementAttributes>
-      <pos x="1880" y="-9080"/>
+      <pos x="2200" y="-9220"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
       <elementAttributes>
         <entry>
           <string>rotation</string>
-          <rotation rotation="2"/>
+          <rotation rotation="3"/>
         </entry>
         <entry>
           <string>Label</string>
-          <string>Address Bit 2</string>
+          <string>Bit 2</string>
         </entry>
       </elementAttributes>
-      <pos x="1880" y="-9040"/>
+      <pos x="2160" y="-9220"/>
     </visualElement>
     <visualElement>
       <elementName>In</elementName>
       <elementAttributes>
         <entry>
           <string>rotation</string>
-          <rotation rotation="2"/>
+          <rotation rotation="3"/>
         </entry>
         <entry>
           <string>Label</string>
-          <string>Address Bit 3</string>
+          <string>Bit 3</string>
         </entry>
       </elementAttributes>
-      <pos x="1880" y="-9000"/>
+      <pos x="2120" y="-9220"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Bit 4</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2080" y="-9220"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Bit 5</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2040" y="-9220"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Bit 6</string>
+        </entry>
+      </elementAttributes>
+      <pos x="2000" y="-9220"/>
+    </visualElement>
+    <visualElement>
+      <elementName>In</elementName>
+      <elementAttributes>
+        <entry>
+          <string>rotation</string>
+          <rotation rotation="3"/>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Bit 7</string>
+        </entry>
+      </elementAttributes>
+      <pos x="1960" y="-9220"/>
     </visualElement>
   </visualElements>
   <wires>
@@ -6125,7 +6069,7 @@
     </wire>
     <wire>
       <p1 x="-2980" y="-8640"/>
-      <p2 x="1880" y="-8640"/>
+      <p2 x="1960" y="-8640"/>
     </wire>
     <wire>
       <p1 x="-2240" y="-2500"/>
@@ -6245,7 +6189,7 @@
     </wire>
     <wire>
       <p1 x="-2960" y="-8680"/>
-      <p2 x="1880" y="-8680"/>
+      <p2 x="2000" y="-8680"/>
     </wire>
     <wire>
       <p1 x="-2240" y="-7660"/>
@@ -6409,7 +6353,7 @@
     </wire>
     <wire>
       <p1 x="-2940" y="-8720"/>
-      <p2 x="1880" y="-8720"/>
+      <p2 x="2040" y="-8720"/>
     </wire>
     <wire>
       <p1 x="-2140" y="-7700"/>
@@ -6565,7 +6509,7 @@
     </wire>
     <wire>
       <p1 x="-2920" y="-8760"/>
-      <p2 x="1880" y="-8760"/>
+      <p2 x="2080" y="-8760"/>
     </wire>
     <wire>
       <p1 x="-2740" y="-2620"/>
@@ -6685,7 +6629,7 @@
     </wire>
     <wire>
       <p1 x="-2900" y="-8800"/>
-      <p2 x="1880" y="-8800"/>
+      <p2 x="2120" y="-8800"/>
     </wire>
     <wire>
       <p1 x="-2240" y="-2660"/>
@@ -6885,7 +6829,7 @@
     </wire>
     <wire>
       <p1 x="-2880" y="-8840"/>
-      <p2 x="1880" y="-8840"/>
+      <p2 x="2160" y="-8840"/>
     </wire>
     <wire>
       <p1 x="-2580" y="-2700"/>
@@ -7053,7 +6997,7 @@
     </wire>
     <wire>
       <p1 x="-2860" y="-8880"/>
-      <p2 x="1880" y="-8880"/>
+      <p2 x="2200" y="-8880"/>
     </wire>
     <wire>
       <p1 x="-2280" y="-2740"/>
@@ -7193,7 +7137,7 @@
     </wire>
     <wire>
       <p1 x="-2840" y="-8920"/>
-      <p2 x="1880" y="-8920"/>
+      <p2 x="2240" y="-8920"/>
     </wire>
     <wire>
       <p1 x="-2240" y="-2780"/>
@@ -7509,7 +7453,7 @@
     </wire>
     <wire>
       <p1 x="-3580" y="-9000"/>
-      <p2 x="1880" y="-9000"/>
+      <p2 x="2120" y="-9000"/>
     </wire>
     <wire>
       <p1 x="-2320" y="-2860"/>
@@ -7689,7 +7633,7 @@
     </wire>
     <wire>
       <p1 x="-3520" y="-9040"/>
-      <p2 x="1880" y="-9040"/>
+      <p2 x="2160" y="-9040"/>
     </wire>
     <wire>
       <p1 x="-2240" y="-2900"/>
@@ -7817,7 +7761,7 @@
     </wire>
     <wire>
       <p1 x="-3460" y="-9080"/>
-      <p2 x="1880" y="-9080"/>
+      <p2 x="2200" y="-9080"/>
     </wire>
     <wire>
       <p1 x="-2900" y="-2940"/>
@@ -7997,7 +7941,7 @@
     </wire>
     <wire>
       <p1 x="-3400" y="-9120"/>
-      <p2 x="1880" y="-9120"/>
+      <p2 x="2240" y="-9120"/>
     </wire>
     <wire>
       <p1 x="-2360" y="-2980"/>
@@ -8588,6 +8532,14 @@
       <p2 x="-2080" y="-7120"/>
     </wire>
     <wire>
+      <p1 x="2080" y="-9220"/>
+      <p2 x="2080" y="-8760"/>
+    </wire>
+    <wire>
+      <p1 x="2080" y="-8760"/>
+      <p2 x="2080" y="-8600"/>
+    </wire>
+    <wire>
       <p1 x="-1060" y="-8280"/>
       <p2 x="-1060" y="-2940"/>
     </wire>
@@ -8908,6 +8860,18 @@
       <p2 x="-2120" y="-8280"/>
     </wire>
     <wire>
+      <p1 x="2120" y="-9220"/>
+      <p2 x="2120" y="-9000"/>
+    </wire>
+    <wire>
+      <p1 x="2120" y="-9000"/>
+      <p2 x="2120" y="-8800"/>
+    </wire>
+    <wire>
+      <p1 x="2120" y="-8800"/>
+      <p2 x="2120" y="-8600"/>
+    </wire>
+    <wire>
       <p1 x="-1100" y="-8340"/>
       <p2 x="-1100" y="-4100"/>
     </wire>
@@ -9224,6 +9188,18 @@
       <p2 x="620" y="-5020"/>
     </wire>
     <wire>
+      <p1 x="2160" y="-9220"/>
+      <p2 x="2160" y="-9040"/>
+    </wire>
+    <wire>
+      <p1 x="2160" y="-9040"/>
+      <p2 x="2160" y="-8840"/>
+    </wire>
+    <wire>
+      <p1 x="2160" y="-8840"/>
+      <p2 x="2160" y="-8600"/>
+    </wire>
+    <wire>
       <p1 x="-1140" y="-8380"/>
       <p2 x="-1140" y="-5260"/>
     </wire>
@@ -9538,6 +9514,18 @@
     <wire>
       <p1 x="660" y="-8100"/>
       <p2 x="660" y="-3860"/>
+    </wire>
+    <wire>
+      <p1 x="2200" y="-9220"/>
+      <p2 x="2200" y="-9080"/>
+    </wire>
+    <wire>
+      <p1 x="2200" y="-9080"/>
+      <p2 x="2200" y="-8880"/>
+    </wire>
+    <wire>
+      <p1 x="2200" y="-8880"/>
+      <p2 x="2200" y="-8600"/>
     </wire>
     <wire>
       <p1 x="-1180" y="-8420"/>
@@ -10298,6 +10286,18 @@
     <wire>
       <p1 x="-2240" y="-180"/>
       <p2 x="-2240" y="-120"/>
+    </wire>
+    <wire>
+      <p1 x="2240" y="-9220"/>
+      <p2 x="2240" y="-9120"/>
+    </wire>
+    <wire>
+      <p1 x="2240" y="-9120"/>
+      <p2 x="2240" y="-8920"/>
+    </wire>
+    <wire>
+      <p1 x="2240" y="-8920"/>
+      <p2 x="2240" y="-8600"/>
     </wire>
     <wire>
       <p1 x="-1220" y="-8460"/>
@@ -11860,6 +11860,14 @@
       <p2 x="-1960" y="-3640"/>
     </wire>
     <wire>
+      <p1 x="1960" y="-9220"/>
+      <p2 x="1960" y="-8640"/>
+    </wire>
+    <wire>
+      <p1 x="1960" y="-8640"/>
+      <p2 x="1960" y="-8600"/>
+    </wire>
+    <wire>
       <p1 x="-3500" y="-8180"/>
       <p2 x="-3500" y="-8160"/>
     </wire>
@@ -12172,6 +12180,14 @@
       <p2 x="-2000" y="-4800"/>
     </wire>
     <wire>
+      <p1 x="2000" y="-9220"/>
+      <p2 x="2000" y="-8680"/>
+    </wire>
+    <wire>
+      <p1 x="2000" y="-8680"/>
+      <p2 x="2000" y="-8600"/>
+    </wire>
+    <wire>
       <p1 x="-980" y="-8200"/>
       <p2 x="-980" y="-620"/>
     </wire>
@@ -12450,6 +12466,14 @@
     <wire>
       <p1 x="-2040" y="-8520"/>
       <p2 x="-2040" y="-5960"/>
+    </wire>
+    <wire>
+      <p1 x="2040" y="-9220"/>
+      <p2 x="2040" y="-8720"/>
+    </wire>
+    <wire>
+      <p1 x="2040" y="-8720"/>
+      <p2 x="2040" y="-8600"/>
     </wire>
     <wire>
       <p1 x="-3580" y="-9000"/>
