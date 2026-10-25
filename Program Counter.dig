@@ -155,15 +155,11 @@
       <elementName>In</elementName>
       <elementAttributes>
         <entry>
-          <string>Description</string>
-          <string>Increment the program counter by 1</string>
-        </entry>
-        <entry>
           <string>Label</string>
-          <string>PC INC</string>
+          <string>PC IN</string>
         </entry>
       </elementAttributes>
-      <pos x="340" y="100"/>
+      <pos x="340" y="-100"/>
     </visualElement>
     <visualElement>
       <elementName>Driver</elementName>
@@ -190,10 +186,10 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>PC IN</string>
+          <string>PC OUT</string>
         </entry>
       </elementAttributes>
-      <pos x="340" y="-100"/>
+      <pos x="340" y="-40"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
@@ -269,11 +265,15 @@
       <elementName>In</elementName>
       <elementAttributes>
         <entry>
+          <string>Description</string>
+          <string>Increment the program counter by 1</string>
+        </entry>
+        <entry>
           <string>Label</string>
-          <string>PC OUT</string>
+          <string>PC INC</string>
         </entry>
       </elementAttributes>
-      <pos x="340" y="-40"/>
+      <pos x="340" y="100"/>
     </visualElement>
     <visualElement>
       <elementName>Out</elementName>
