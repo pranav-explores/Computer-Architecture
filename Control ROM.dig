@@ -26,12 +26,12 @@
       <elementName>ROM</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>Control ROM</string>
-        </entry>
-        <entry>
           <string>AddrBits</string>
           <int>9</int>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Control ROM</string>
         </entry>
         <entry>
           <string>Bits</string>
@@ -39,30 +39,27 @@
         </entry>
         <entry>
           <string>Data</string>
-          <data>102,1404,6*10000,102,1404,2100,10408,4*10000,102,1404,12008,5*10000
-,102,1404,2100,420,1c048,10000,10000,10000,102,1404,2100,420,1c0c8
-,10000,10000,10000,102,1404,2100,10210,4*10000,102,1404,10810
-,5*10000,102,1404,12001,5*10000,102,1404,6*10000,102,1404,6*10000
-,102,1404,6*10000,102,1404,6*10000,102,1404,6*10000,102,1404,6*10000
-,102,1404,6*10000,102,1404,30000,5*10000,102,1404,6*10000,102
-,1404,2100,10408,4*10000,102,1404,12008,5*10000,102,1404,2100
-,420,1c048,10000,10000,10000,102,1404,2100,420,1c0c8,10000,10000,10000
-,102,1404,2100,10210,4*10000,102,1404,10810,5*10000,102,1404,12001
-,5*10000,102,1404,6*10000,102,1404,12001,5*10000,102,1404,6*10000
-,102,1404,6*10000,102,1404,6*10000,102,1404,6*10000,102,1404,6*10000
-,102,1404,30000,5*10000,102,1404,6*10000,102,1404,2100,10408,4*10000
-,102,1404,12008,5*10000,102,1404,2100,420,1c048,10000,10000,10000
-,102,1404,2100,420,1c0c8,10000,10000,10000,102,1404,2100,10210
-,4*10000,102,1404,10810,5*10000,102,1404,12001,5*10000,102,1404
-,12001,5*10000,102,1404,6*10000,102,1404,6*10000,102,1404,6*10000
-,102,1404,6*10000,102,1404,6*10000,102,1404,6*10000,102,1404,30000
-,5*10000,102,1404,6*10000,102,1404,2100,10408,4*10000,102,1404
-,12008,5*10000,102,1404,2100,420,1c048,10000,10000,10000,102,1404
-,2100,420,1c0c8,10000,10000,10000,102,1404,2100,10210,4*10000
-,102,1404,10810,5*10000,102,1404,12001,5*10000,102,1404,12001
-,5*10000,102,1404,12001,5*10000,102,1404,6*10000,102,1404,6*10000
-,102,1404,6*10000,102,1404,6*10000,102,1404,6*10000,102,1404,30000
-,5*10000</data>
+          <data>102,1404,4000,5*0,102,1404,2100,4408,4*0,102,1404,2100,420,4048
+,0,0,0,102,1404,2100,420,40c8,0,0,0,102,1404,2100,4210,4*0,102
+,1404,4810,5*0,102,1404,6001,5*0,102,1404,8000,4000,4*0,102,1404
+,10000,4000,4*0,102,1404,4000,5*0,102,1404,4000,5*0,102,1404,4000
+,5*0,102,1404,4000,5*0,102,1404,4000,5*0,102,1404,4000,5*0,102
+,1404,24000,5*0,102,1404,4000,5*0,102,1404,2100,4408,4*0,102,1404
+,2100,420,4048,0,0,0,102,1404,2100,420,40c8,0,0,0,102,1404,2100
+,4210,4*0,102,1404,4810,5*0,102,1404,6001,5*0,102,1404,8000,6001
+,4*0,102,1404,10000,4000,4*0,102,1404,4000,5*0,102,1404,4000,5*0
+,102,1404,4000,5*0,102,1404,4000,5*0,102,1404,4000,5*0,102,1404
+,4000,5*0,102,1404,24000,5*0,102,1404,4000,5*0,102,1404,2100,4408
+,4*0,102,1404,2100,420,4048,0,0,0,102,1404,2100,420,40c8,0,0,0
+,102,1404,2100,4210,4*0,102,1404,4810,5*0,102,1404,6001,5*0,102
+,1404,8000,4000,4*0,102,1404,10000,6001,4*0,102,1404,4000,5*0
+,102,1404,4000,5*0,102,1404,4000,5*0,102,1404,4000,5*0,102,1404
+,4000,5*0,102,1404,4000,5*0,102,1404,24000,5*0,102,1404,4000,5*0
+,102,1404,2100,4408,4*0,102,1404,2100,420,4048,0,0,0,102,1404
+,2100,420,40c8,0,0,0,102,1404,2100,4210,4*0,102,1404,4810,5*0
+,102,1404,6001,5*0,102,1404,8000,6001,4*0,102,1404,10000,6001
+,4*0,102,1404,24000,5*0,102,1404,4000,5*0,102,1404,4000,5*0,102
+,1404,4000,5*0,102,1404,4000,5*0,102,1404,4000,5*0,102,1404,4000</data>
         </entry>
         <entry>
           <string>intFormat</string>
@@ -75,12 +72,12 @@
       <elementName>Splitter</elementName>
       <elementAttributes>
         <entry>
-          <string>Input Splitting</string>
-          <string>1*9</string>
-        </entry>
-        <entry>
           <string>splitterSpreading</string>
           <int>2</int>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>1*9</string>
         </entry>
         <entry>
           <string>Output Splitting</string>
@@ -98,12 +95,12 @@
       <elementName>Splitter</elementName>
       <elementAttributes>
         <entry>
-          <string>Input Splitting</string>
-          <string>18</string>
-        </entry>
-        <entry>
           <string>splitterSpreading</string>
           <int>2</int>
+        </entry>
+        <entry>
+          <string>Input Splitting</string>
+          <string>18</string>
         </entry>
         <entry>
           <string>Output Splitting</string>
@@ -187,7 +184,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Zero Flag</string>
+          <string>Carry Flag</string>
         </entry>
       </elementAttributes>
       <pos x="480" y="540"/>
@@ -197,7 +194,7 @@
       <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>Carry Flag</string>
+          <string>Zero Flag</string>
         </entry>
       </elementAttributes>
       <pos x="480" y="580"/>
@@ -206,12 +203,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>PC IN</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Writes the value on the bus into the Program Counter</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>PC IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="280"/>
@@ -220,12 +217,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>PC OUT</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Reads the value in the Program Counter onto the bus</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>PC OUT</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="320"/>
@@ -234,12 +231,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>PC INC</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Increments the Program Counter by 1</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>PC INC</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="360"/>
@@ -248,12 +245,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>Reg A IN</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Writes the value on the bus into Register A</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Reg A IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="400"/>
@@ -262,12 +259,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>Reg A OUT</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Reads the value in Register A onto the bus</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Reg A OUT</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="440"/>
@@ -276,12 +273,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>Reg B IN</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Writes the value on the bus into Register B</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>Reg B IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="480"/>
@@ -290,12 +287,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>ALU OUT</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Reads the value in the ALU onto the bus</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>ALU OUT</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="520"/>
@@ -304,12 +301,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>SUB</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Subtracts B from A, i.e A - B</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>SUB</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="560"/>
@@ -318,12 +315,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>MAR IN</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Writes the value on the bus into the MAR</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>MAR IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="600"/>
@@ -332,12 +329,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>RAM IN</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Writes the value on the bus into the RAM at the address pointed by the MAR</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>RAM IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="640"/>
@@ -346,12 +343,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>RAM OUT</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Reads the value in the RAM at the address pointed by the MAR onto the bus</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>RAM OUT</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="680"/>
@@ -360,12 +357,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>DISP IN</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Writes the value on the bus into the Display Register</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>DISP IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="720"/>
@@ -374,12 +371,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>IR IN</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Writes the value on the bus into the Instructions Register</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>IR IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="760"/>
@@ -388,12 +385,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>IR OUT</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Reads the value in the Instruction Register onto the bus</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>IR OUT</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="800"/>
@@ -402,26 +399,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>JC IN</string>
-        </entry>
-        <entry>
           <string>Description</string>
           <string>Writes the value on the bus into the Carry Register</string>
         </entry>
-      </elementAttributes>
-      <pos x="740" y="840"/>
-    </visualElement>
-    <visualElement>
-      <elementName>Out</elementName>
-      <elementAttributes>
         <entry>
           <string>Label</string>
-          <string>JZ IN</string>
-        </entry>
-        <entry>
-          <string>Description</string>
-          <string>Writes the value on the bus into the Zero Register</string>
+          <string>JC IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="880"/>
@@ -430,12 +413,12 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>SC Reset</string>
+          <string>Description</string>
+          <string>Writes the value on the bus into the Zero Register</string>
         </entry>
         <entry>
-          <string>Description</string>
-          <string>Resets the Step Counter to 0</string>
+          <string>Label</string>
+          <string>JZ IN</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="920"/>
@@ -444,12 +427,26 @@
       <elementName>Out</elementName>
       <elementAttributes>
         <entry>
-          <string>Label</string>
-          <string>HALT</string>
+          <string>Description</string>
+          <string>Resets the Step Counter to 0</string>
         </entry>
+        <entry>
+          <string>Label</string>
+          <string>SC Reset</string>
+        </entry>
+      </elementAttributes>
+      <pos x="740" y="840"/>
+    </visualElement>
+    <visualElement>
+      <elementName>Out</elementName>
+      <elementAttributes>
         <entry>
           <string>Description</string>
           <string>Stops the program</string>
+        </entry>
+        <entry>
+          <string>Label</string>
+          <string>HALT</string>
         </entry>
       </elementAttributes>
       <pos x="740" y="960"/>

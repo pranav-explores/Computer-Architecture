@@ -1,0 +1,10 @@
+Instruction   Opcode   Operand/Argument(4 Bits)    Description
+LDA           0001     RAM[Argument]               Loads register A with the value at an address in RAM
+ADD           0010     RAM[Argument]               Adds the value in register A and the value at an address in RAM  and then stores the value in register A
+SUB           0011     RAM[Argument]               Subtracts the value at an address in RAM from the value in register A and then stores the value in register A
+STR           0100     RAM[Argument]               Stores the value in Register A at an address in RAM
+DIS           0101     -                           Displays the value in register A on the seven segment displays
+JMP           0110     Argument                    Sets the program counter to the literal argument
+JC            0111     Argument                    Sets the program counter to the literal argument if last the ALU operation has final carry equal to one
+JZ            1000     Argument                    Sets the program counter to the literal argument if last the ALU operation is zero
+HLT           1111     -                           Stops the program
