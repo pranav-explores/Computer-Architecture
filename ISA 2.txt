@@ -1,0 +1,15 @@
+Instruction   Opcode(6 Bits)    Operands/Arguments(2, 2, 2, 8 Bits)    Description
+LDR           000001            Reg[Arg0], -, -, RAM[Arg3]             Loads the value in the specified address of RAM into the selected register.
+CPY           000010            Reg[Arg0], Reg[Arg1], -, -             Copies the value in one register into another register.
+STR           000011            Reg[Arg0], -, -, RAM[Arg3]             Stores the value in the selected register into the specified address in RAM.
+ADD           000100            Reg[Arg0], Reg[Arg1], Reg[Arg2], -     Stores the value Reg[Arg1] + Reg[Arg2] in Reg[Arg0].
+SUB           000101            Reg[Arg0], Reg[Arg1], Reg[Arg2], -     Stores the value Reg[Arg1] - Reg[Arg2] in Reg[Arg0].
+-
+-
+-
+DIS           001001            Reg[Arg0], -, -, -                     Displays the value in the selected register on the seven segment displays.
+JMP           010001            -, -, -, Arg3                          Sets the program counter to the literal argument.
+JC            010010            -, -, -, Arg3                          Sets the program counter to the literal argument if last the ALU operation has final carry equal to one.
+JZ            010011            -, -, -, Arg3                          Sets the program counter to the literal argument if last the ALU operation is zero.
+HLT           111111            -, -, -, -                             Stops the program.
+
